@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #333;
+            color: #fff;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start; 
+       }
+        header .logo {
+            margin-right: auto;
+        }
+        header .logo img {
+            height: 40px;
+        }
+        nav {
+            position: relative;
+        }
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+        }
+        nav ul li {
+            position: relative;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 15px;
+            display: block;
+        }
+        nav ul li:hover > ul {
+            display: block;
+        }
+        nav ul ul {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background-color: #444;
+        }
+        nav ul ul li a {
+            padding: 8px 12px;
+        }
+        body{
+            background-size: cover;
+            background-image:url(nikesh635.jpg) ;
+        }
+         nav {
+            margin-left: auto; 
+            position: relative;
+}
+         .cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 30px 20px;
+}
+.card {
+    background: white;
+    padding: 20px;
+    width: 220px;
+    text-align: center;
+    border-radius: 10px;
+    font-weight: 500;
+    cursor: pointer;
+    border-left: 5px solid #1565c0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    animation: fadeInUp 0.5s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.18);
+}
+    </style>
+</head>
+<body>
+    <header class="top_header"  align="center">
+        <div class="uivarsity">
+            <img src="guni-logo.png" alt="ganpat univarsity" class="logo">
+            <di style="color: red;">
+                <h2>GANPAT UNIVARSITY</h2>
+                <P class="tagline">|| विद्या समाजोकर्ष ||</P>
+
+            </di>
+        </div>
+        </header>
+        <header align="">
+        <nav>
+            <ul>
+                <li>
+                    <a href="#">HOME ▼</a>
+                    <ul>
+                        <li><a href="#link1">Link 1</a></li>
+                        <li><a href="#link2">Link 2</a></li>
+                        <li><a href="#link3">Link 3</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#">SUBJECT ▼</a>
+                    <ul>
+                        <li><a href="ews_unit_1.pdf" target="_blank">EWS 1 (PDF)</a></li>
+                        <li><a href="#link2">AWP 2</a></li>
+                        <li><a href="#link3">LDP 3</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <section class="cards">
+    <div class="card">
+        <h3>About Institute</h3>
+        <p>AMPICS provides quality computer education with modern infrastructure and experienced faculty.</p>
+    </div>
+
+    <div class="card">
+        <h3>Courses Offered</h3>
+        <ul>
+            <li>BCA</li>
+            <li>MCA</li>
+            <li>BCA (Hons.)</li>
+            <li>BCA + MCA</li>
+        </ul>
+    </div>
+    <div class="card">
+        <h3>Facilities</h3>
+        <p>Smart classrooms, computer labs, digital library, and Wi-Fi campus.</p>
+    </div>
+</section>
+</body>
+</html>
